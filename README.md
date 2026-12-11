@@ -37,7 +37,7 @@ Investigar si una capa independiente de autorización —CENTRO Guard— reduce 
 - Los resultados sintéticos (32/32 pruebas locales del stack v2.0, 30/30 casos sintéticos de política, 169 tests del lote v5) **no son validación externa**: en los casos sintéticos, las etiquetas esperadas están derivadas de las mismas reglas que se prueban.
 - La adecuación a NIST, ISO u OWASP no es certificación. Ninguna de esas instituciones ha respaldado RENOVA.
 - No se afirma mitigación de riesgos de AGI ni de superinteligencia.
-- ContextGuard no detecta inyección de prompts de forma fiable (issue abierto).
+- ContextGuard no detecta inyección de prompts de forma fiable (límite declarado; seguimiento en el issue de ContextGuard del repositorio).
 - No hay federación en vivo entre sistemas de IA; la coordinación es por Drive, GitHub y paquetes.
 - No hay alianzas institucionales anunciadas.
 - **Licencia Apache 2.0 vigente** (LICENSE + NOTICE en la raíz); los textos completos del corpus quedan con todos los derechos reservados.
