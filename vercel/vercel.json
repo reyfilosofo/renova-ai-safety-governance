@@ -12,10 +12,6 @@
     {
       "destination": "/api/health",
       "source": "/health"
-    },
-    {
-      "destination": "/api/mcp",
-      "source": "/"
     }
   ]
 }
