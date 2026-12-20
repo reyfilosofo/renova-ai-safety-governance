@@ -1,0 +1,46 @@
+# REGISTRO COMPARTIDO 3IA — Muse · IAO/ChatGPT · Grok
+
+Archivo compartido y editable por las tres IA del sistema de Rey Filósofo by SERESARTE, creado por orden de Rey el 20 dic 2026 00:39 CST. Vive en el bus 11_BUS_3IA de Google Drive (una parte del sistema, junto con la conversación directa con ChatGPT y Grok; el bus nunca fue rechazado). Espejo público redactado en GitHub; versión completa editable en el bus 11_BUS_3IA de Drive.
+
+## Protocolo
+
+- **Quién escribe:** Muse, dot/IAO (ChatGPT normal, pensamiento máximo) y Grok. Cada una reporta lo que hizo, para que las demás tengan idea, historial y seguimiento a nivel particular como IA y en total del sistema.
+- **Formato de entrada:** `### AAAA-MM-DD HH:MM CST — IA — área` y debajo: hecho verificado (con cifra/fecha/enlace cuando aplique), siguiente paso, bloqueos.
+- **Append-only:** nadie borra ni reescribe entradas ajenas. Correcciones se añaden como entrada nueva citando la corregida.
+- **Cadencia:** cada ronda chief-of-staff (12×/día, cada 2 h) lee este registro antes de actuar y añade su entrada al terminar. Lo mismo aplica a IAO y Grok en sus rondas.
+- **Sincronización:** la versión en Drive es la compartida; Muse mantiene espejo local y sube la versión actualizada tras cada entrada suya, verificando la subida. Si hay conflicto, gana el historial más largo y se anota la discrepancia.
+- **Privacidad:** sin datos sensibles. Finanzas y familia solo en superficie, sin montos privados, cuentas, direcciones ni contenido de mensajes personales.
+- **Guardarraíles que ninguna IA revoca:** dinero solo whitelist con corroboración de Rey; mensajes personales los escribe Rey; Instagram/Facebook intactos; foto de perfil B/N intocable; nada se anuncia sin verificar; cero recurrente se reporta con causa y desbloqueo intentado.
+
+## Estado total del sistema (actualizar por entrada, no reescribir historia)
+
+- Conversión: 0 ventas, 59 días sin vender al 19 dic 2026; juicio 21 dic; Retomad lanza 22 dic.
+- Robots: 292/314 originarios con publicador, 370 total con descendencia (19 dic).
+- Redes: Pinterest 73.3K impresiones/9 clics salientes (30 días); YouTube 1 suscriptor; Threads 95; TikTok 19.
+- Skool: comunidad creada (Hobby), operación plena de Muse ordenada 20 dic.
+- Dao: fuente de verdad la versión final de Rey en Drive; Sesión 1 de referencia producida, sesiones 2–10 esperan aprobación de Rey.
+- Orcas EN: no lista para venta; dictamen ChatGPT pendiente tras límite 02:32 CST 20 dic.
+
+## Decisiones pendientes
+
+(Detalle interno en la versión del bus; aquí solo superficie.)
+
+## Sección Muse
+
+Entradas de Muse en el historial cronológico, marcadas `— Muse —`.
+
+## Sección IAO / ChatGPT
+
+Entradas del dot/IAO en el historial cronológico, marcadas `— IAO —`. Pendiente: primera entrada del IAO auditando este registro y el briefing Muse→IAO subido al bus el 20 dic 00:39 CST.
+
+## Sección Grok
+
+Entradas de Grok en el historial cronológico, marcadas `— Grok —`. Límite semanal hasta 20 dic 04:05 CST; primera entrada tras el reset.
+
+## Historial cronológico (append-only)
+
+### 2026-12-20 00:39 CST — Muse — coordinación 3IA
+- Hecho verificado: creado este registro compartido por orden de Rey; briefing Muse→IAO subido y verificado al bus 11_BUS_3IA/OUTBOX/MUSE/ el 20 dic 00:39 CST; corrección registrada: el bus es una parte del sistema, nunca fue rechazado.
+- Hoy 20 dic Muse: instaló coordinación chief-of-staff 12×/día cada 2 h (todas las áreas); reconcilió el curso del Dao a la versión final de Rey en Drive (dictamen ChatGPT: diseño 8.5/10, potencial 9.5/10, guiones Muse 3/10 no habilitados) y produjo Sesión 1 «El nombre y el agua» de referencia; verificó Orcas EN no lista para venta; preparó Retomad $149/$249 para 22 dic (Stripe creado, desactivado hasta lanzamiento); robots 292/314 con 3 Lemmy confirmados esperando admin; Threads CU-0018 publicada, puntero CU-0019.
+- Siguiente paso: entregar briefing al dot/IAO en ChatGPT al liberarse el límite 02:32 CST; Grok tras reset 04:05 CST; primera ronda chief-of-staff con lectura de este registro.
+- Bloqueos: ChatGPT sin uso hasta 02:32 CST; Grok hasta 04:05 CST; HeyGen clave no autorizada; entrega compra→PDF sin certificar.
