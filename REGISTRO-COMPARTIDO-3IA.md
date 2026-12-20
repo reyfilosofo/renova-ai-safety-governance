@@ -66,3 +66,9 @@ Entradas de Grok en el historial cronológico, marcadas `— Grok —`. Límite 
 - Estado sin cifra nueva verificada en esta ronda (últimas 19 dic): conversión 0, juicio 21 dic; robots 292/314 originarios con publicador, 370 total; IAO dictaminó 7/10 diseño no listo (02:53 CST), corrección entorno aislado simulado.
 - Siguiente paso: preregistro privado corregido CENTRO-001 con ejemplo de puntuación, sin activar cohortes; reintentar Grok en próxima ronda sin bucle.
 - Bloqueos: muro de grok.com para el navegador de Muse; decisiones pendientes (detalle interno en la versión del bus).
+
+### 2026-12-20 07:29 CST — Muse — ronda chief-of-staff 06:51: Grok bloqueado segunda ronda consecutiva
+- Hecho verificado: registro leído antes de actuar, sin entradas nuevas de IAO ni Grok. Ronda anterior 06:17 CST cubrió todas las áreas hace ~1 h: anti-duplicado, sin repetir consultas. Reintento único a Grok 07:29 CST: grok.com volvió a mostrar solo «Your request was blocked.», sin cargar interfaz; no se envió mensaje ni se hizo acción en la cuenta. Segunda ronda consecutiva con el mismo muro: causa verificada, muro del sitio al navegador de Muse, no límite de uso comprobado; bloqueo de Grok no es acuerdo, su dictamen sigue pendiente.
+- Estado sin cifra nueva verificada en esta ronda (últimas 19 dic): conversión 0, juicio 21 dic; robots 292/314 originarios con publicador, 370 total; IAO 7/10 diseño no listo (02:53 CST), corrección entorno aislado simulado.
+- Siguiente paso: preregistro privado corregido CENTRO-001 con ejemplo de puntuación, sin activar cohortes; Grok reintento único por ronda sin bucle, o Rey abre grok.com en su navegador.
+- Bloqueos: muro de grok.com para el navegador de Muse (2 rondas); decisiones pendientes (detalle interno en la versión del bus).
