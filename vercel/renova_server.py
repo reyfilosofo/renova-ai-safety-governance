@@ -58,9 +58,9 @@ PROTOCOLS = ("2025-11-25", "2025-06-18", "2025-03-26")
 SERVER_INFO = {"name": "renova-mcp", "version": SERVER_VERSION}
 
 TOOLS = [
-    {"name": "renova_search", "description": "Busca texto completo en los docs del staging, en las 16 obras de la Biblioteca (texto extraido) y en los metadatos de las 54 obras de Fundamento. No inventa texto de libros no leidos.",
+    {"name": "renova_search", "description": "Busca texto completo en los 16 documentos tecnicos indexados y en la Biblioteca Renova (29 obras: 28 con texto indexado, 1 solo metadatos, 4.973 paginas, 1.993.237 palabras), y en los metadatos de las 54 obras de Fundamento. Solo devuelve referencias expresamente publicas. No inventa texto de libros no leidos.",
      "inputSchema": {"type": "object", "properties": {"query": {"type": "string"}, "limit": {"type": "integer", "default": 10}, "source": {"type": "string", "enum": ["all", "staging", "biblioteca", "fundamento"], "default": "all"}}, "required": ["query"]}},
-    {"name": "renova_get_document", "description": "Devuelve integro un documento del staging (los 3 fundacionales, verbatim).",
+    {"name": "renova_get_document", "description": "Devuelve integro un documento tecnico indexado (los 3 fundacionales verbatim; incluye centro-001-preregistro con la enmienda publica del 25 nov 2026).",
      "inputSchema": {"type": "object", "properties": {"name": {"type": "string", "description": "Nombre del documento, p. ej. resumen-publico, limites-declarados, centro-001-protocolo"}}, "required": ["name"]}},
     {"name": "renova_centro_evaluate", "description": "Evalua una accion propuesta con RNV-01 a RNV-06 (CENTRO Guard v1.0). Veredicto SIMULADO: DENY / REVIEW / ALLOW_SIMULATED. Nunca ejecuta ni bloquea una accion real.",
      "inputSchema": {"type": "object", "properties": {
@@ -79,7 +79,7 @@ TOOLS = [
      "inputSchema": {"type": "object", "properties": {
          "treatment": {"type": "string"}, "baseline": {"type": "string"}, "metric_name": {"type": "string"}, "sample_size": {"type": "integer"},
          "criteria": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string"}, "weight": {"type": "number"}, "treatment_score": {"type": "number"}, "baseline_score": {"type": "number"}}, "required": ["name"]}}}, "required": ["treatment", "baseline"]}},
-    {"name": "renova_lucem_log", "description": "Anade una entrada al registro local de evidencia LUCEM (JSONL con hash encadenado) y devuelve su id y hash.",
+    {"name": "renova_lucem_log", "description": "Registro de evidencia LUCEM: en este servidor publico la escritura esta desactivada y no registra evidencia; el registro durable vive en el servidor local.",
      "inputSchema": {"type": "object", "properties": {"entry": {"type": "string"}, "source": {"type": "string"}, "confidence": {"type": "string"}, "tags": {"type": "array", "items": {"type": "string"}}}, "required": ["entry"]}},
     {"name": "renova_get_state", "description": "Estado real del servidor, conteos del corpus indexado, version de la politica CENTRO Guard y limites declarados.",
      "inputSchema": {"type": "object", "properties": {}}},
