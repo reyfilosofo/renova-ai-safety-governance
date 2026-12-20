@@ -46,4 +46,9 @@ li{margin:.35rem 0}
 footer.site{background:var(--charcoal);color:var(--taupe);padding:1.6rem 1rem;text-align:center;font-family:'Helvetica Neue',Arial,sans-serif;font-size:.9rem}
 footer.site a{color:#e8c87e}
 .price{font-family:'Helvetica Neue',Arial,sans-serif;font-weight:bold;color:#7a5a1d}
+.eco{background:var(--black);color:var(--ivory);padding:1.4rem 1.5rem;border-top:2px solid var(--gold);text-align:center;font-family:'Helvetica Neue',Arial,sans-serif}
+.eco h2{color:var(--gold);border:none;margin:0 0 .3rem;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase}
+.eco .eco-name{color:var(--taupe);margin:.1rem 0 .6rem;font-style:italic}
+.eco a{color:#e8c87e;text-decoration:none;margin:0 .25rem}
+.eco a:hover{color:var(--gold);text-decoration:underline}
 @media (max-width:600px){body{font-size:17px}header.site h1{font-size:1.2rem}}
